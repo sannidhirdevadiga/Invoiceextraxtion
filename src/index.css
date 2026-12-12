@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-ivory: #F6F3EC;
+  --color-parchment: #EFEAE0;
+  --color-paper: #FFFFFF;
+  --color-charcoal: #20201E;
+  --color-muted: #85827C;
+  --color-terracotta: #C76B48;
+  --color-burgundy: #672F29;
+  --color-moss: #2E6F4E;
+  --color-hairline: #E3DDD2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F6F3EC;
+    color: #20201E;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F6F3EC;
+    color: #20201E;
+  }
+
+  /* Subtle archival linen texture across the ivory canvas */
+  .paper-grain {
+    background-image: radial-gradient(rgba(32, 32, 30, 0.032) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  .tabular-figures {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F3EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4CDC0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B0A0;
+}

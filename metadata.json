@@ -1,0 +1,8 @@
+{
+  "name": "PAPERTRAIL",
+  "description": "Every document. Accounted for. Intelligent invoice and receipt extraction, arithmetic verification, and structured export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
